@@ -5,7 +5,7 @@ months. MSc Data Science graduate (Christ University, Bangalore) building AI
 systems that are meant to be explained, not just demoed. Looking at AI
 Engineer / Generative AI roles.
 
-📄 [Resume](https://drive.google.com/file/d/11AdxQZ710vO0aKelq27CtoAG36LLLiMP/view?usp=drivesdk)
+📄 [Resume](https://drive.google.com/file/d/1OD6uMKKe7hmIvTzp06vL-LEI3xC14tpm/view?usp=drivesdk)
 
 ---
 
